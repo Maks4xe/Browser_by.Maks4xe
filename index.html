@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Browser_by.Maks4xe</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="titlebar">
+      <div class="brand-mark"><span class="mark-core"></span><span>Browser_by.Maks4xe</span></div>
+      <div class="window-caption">private browsing, your way</div>
+      <div class="title-actions"><button class="icon-button" title="Minimize">−</button><button class="icon-button" title="Maximize">□</button><button class="icon-button close" title="Close">×</button></div>
+    </header>
+
+    <section class="tab-strip">
+      <div class="tabs" id="tabs"></div>
+      <button class="new-tab" id="newTab" title="New tab">+</button>
+      <button class="tab-menu" title="Tab menu">☰</button>
+    </section>
+
+    <section class="toolbar">
+      <div class="nav-controls"><button class="icon-button" id="back" title="Back">←</button><button class="icon-button" id="forward" title="Forward">→</button><button class="icon-button" id="reload" title="Reload">↻</button></div>
+      <form class="omnibox-wrap" id="addressForm"><span class="site-signal">✦</span><input id="address" aria-label="Address" value="Browser_by.Maks4xe://home" autocomplete="off" /><button type="button" class="clear-address" id="clearAddress">×</button></form>
+      <div class="toolbar-actions"><button class="toolbar-button" id="vpnButton"><span class="vpn-dot"></span><span>VPN</span><strong id="vpnState">off</strong></button><button class="icon-button" id="bookmark" title="Bookmark">☆</button><button class="icon-button" id="more" title="More">···</button></div>
+    </section>
+
+    <div class="workspace">
+      <aside class="side-rail">
+        <button class="rail-button active" data-view="home" title="Home">⌂</button>
+        <button class="rail-button" data-view="bookmarks" title="Bookmarks">▱</button>
+        <button class="rail-button" data-view="history" title="History">◷</button>
+        <button class="rail-button" data-view="downloads" title="Downloads">⇩</button>
+        <div class="rail-spacer"></div>
+        <button class="rail-button" data-view="settings" title="Settings">⚙</button>
+      </aside>
+
+      <main class="content" id="content"></main>
+    </div>
+    <div class="statusbar"><span id="statusText">Ready for a quieter web.</span><span class="status-right"><span class="privacy-pip"></span> Tracker protection on <span class="status-divider"></span> Browser_by.Maks4xe 0.1.0</span></div>
+  </div>
+  <script src="renderer.js"></script>
+</body>
+</html>

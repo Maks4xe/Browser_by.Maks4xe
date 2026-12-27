@@ -1,0 +1,25 @@
+{
+  "name": "browser-by-maks4xe",
+  "version": "0.1.0",
+  "description": "Browser_by.Maks4xe — a customizable Windows browser shell built with Electron.",
+  "main": "src/main/main.js",
+  "author": "Maks4xe contributors",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "build": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^36.3.2",
+    "electron-builder": "^26.0.12",
+    "sharp": "^0.33.5"
+  },
+  "build": {
+    "appId": "com.maks4xe.browser",
+    "productName": "Browser_by.Maks4xe",
+    "files": ["src/**/*", "assets/**/*", "package.json"],
+    "win": { "target": "nsis", "icon": "assets/icon.ico" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}
